@@ -1,0 +1,8 @@
+name,category,total,correct,duration_sec,timestamp
+Good Row,password,5,4,30,2026-10-01T10:00:00
+Bad Category,gaming,5,4,30,2026-10-01T10:05:00
+Too Many Correct,phishing,5,9,30,2026-10-01T10:10:00
+,password,5,3,30,
+Not A Number,password,five,3,30,
+Bad Date,mixed,5,3,30,yesterday
+Another Good,online_safety,10,7,88.5,2026-10-02T09:00:00

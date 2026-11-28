@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+data/results.json
+data/*.corrupt-*.json
+exports/*
+!exports/.gitkeep

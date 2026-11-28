@@ -1,0 +1,46 @@
+name,category,total,correct,duration_sec,timestamp
+Aarav,mixed,10,5,65.8,2026-09-01T09:00:00
+Diya,mixed,10,5,178.6,2026-09-01T16:00:00
+Rohan,online_safety,5,3,52.2,2026-09-01T23:00:00
+Sneha,password,8,3,128.6,2026-09-02T06:00:00
+Kabir,online_safety,10,6,97.5,2026-09-02T13:00:00
+Meera,password,8,6,112.1,2026-09-02T20:00:00
+Ishaan,mixed,10,4,87.5,2026-09-03T03:00:00
+Priya,phishing,8,4,114.9,2026-09-03T10:00:00
+Vikram,mixed,5,2,73.1,2026-09-03T17:00:00
+Anaya,password,5,2,52.7,2026-09-04T00:00:00
+Arjun,password,5,3,38.3,2026-09-04T07:00:00
+Nisha,online_safety,8,5,60.8,2026-09-04T14:00:00
+Rahul,mixed,8,4,121.8,2026-09-04T21:00:00
+Tara,phishing,8,5,127.2,2026-09-05T04:00:00
+Zoya,password,8,6,97.8,2026-09-05T11:00:00
+Aarav,password,10,5,183.1,2026-09-05T18:00:00
+Diya,mixed,5,4,69.0,2026-09-06T01:00:00
+Rohan,online_safety,5,3,87.0,2026-09-06T08:00:00
+Sneha,mixed,10,7,77.1,2026-09-06T15:00:00
+Kabir,online_safety,8,7,105.6,2026-09-06T22:00:00
+Meera,online_safety,5,3,57.6,2026-09-07T05:00:00
+Ishaan,password,10,7,127.9,2026-09-07T12:00:00
+Priya,online_safety,10,8,117.4,2026-09-07T19:00:00
+Vikram,password,8,6,149.4,2026-09-08T02:00:00
+Anaya,password,8,6,150.8,2026-09-08T09:00:00
+Arjun,online_safety,5,3,99.4,2026-09-08T16:00:00
+Nisha,phishing,5,4,83.1,2026-09-08T23:00:00
+Rahul,password,8,6,85.1,2026-09-09T06:00:00
+Tara,mixed,10,7,60.9,2026-09-09T13:00:00
+Zoya,online_safety,5,4,40.7,2026-09-09T20:00:00
+Aarav,phishing,8,6,103.8,2026-09-10T03:00:00
+Diya,phishing,8,5,136.4,2026-09-10T10:00:00
+Rohan,online_safety,5,5,45.2,2026-09-10T17:00:00
+Sneha,password,10,8,154.1,2026-09-11T00:00:00
+Kabir,mixed,8,6,72.3,2026-09-11T07:00:00
+Meera,phishing,10,10,136.1,2026-09-11T14:00:00
+Ishaan,mixed,10,7,198.2,2026-09-11T21:00:00
+Priya,phishing,8,6,51.7,2026-09-12T04:00:00
+Edge Zero,password,10,0,45.0,2026-09-13T09:00:00
+Edge Perfect,phishing,10,10,60.0,2026-09-13T10:00:00
+Edge One,online_safety,1,1,4.2,2026-09-13T11:00:00
+Edge Max,mixed,50,25,600.0,2026-09-13T12:00:00
+Speedy,mixed,10,10,1.5,2026-09-13T13:00:00
+Slow Poke,password,5,2,3600.0,2026-09-13T14:00:00
+Half Way,phishing,8,4,70.0,2026-09-13T15:00:00
